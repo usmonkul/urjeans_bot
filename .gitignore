@@ -1,0 +1,6 @@
+.venv
+.env
+reports_bot.db
+_pycache_
+__pycache__
+__pycache__/
